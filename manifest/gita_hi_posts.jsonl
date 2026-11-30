@@ -5,3 +5,11 @@
 {"date": "2026-12-05", "slot": "19:00", "type": "CAROUSEL", "slides": 5, "countdown_day": 0, "ref": "4.36", "hook": "पुरानी गलतियों का बोझ है?", "bg": "bgbank/s08.png", "files": ["cards/ghc_4_36_hook.png", "cards/ghc_4_36_s2.png", "cards/ghc_4_36_s3.png", "cards/ghc_4_36_s4.png", "cards/ghc_4_36_s5.png"]}
 {"date": "2026-12-06", "slot": "19:00", "type": "CAROUSEL", "slides": 5, "countdown_day": 0, "ref": "2.38", "hook": "हारने का डर सताता है?", "bg": "bgbank/s19.png", "files": ["cards/ghc_2_38_hook.png", "cards/ghc_2_38_s2.png", "cards/ghc_2_38_s3.png", "cards/ghc_2_38_s4.png", "cards/ghc_2_38_s5.png"]}
 {"date": "2026-12-07", "slot": "19:00", "type": "CAROUSEL", "slides": 5, "countdown_day": 0, "ref": "4.42", "hook": "मन संदेह से घिरा रहता है?", "bg": "bgbank/n08.png", "files": ["cards/ghc_4_42_hook.png", "cards/ghc_4_42_s2.png", "cards/ghc_4_42_s3.png", "cards/ghc_4_42_s4.png", "cards/ghc_4_42_s5.png"]}
+{"date": "2026-12-01", "slot": "12:00", "type": "REEL", "ref": "9.18", "hook": "अकेलापन महसूस होता है?", "bg": "bgbank/s12.png", "files": ["reels/ghi_9_18.mp4"]}
+{"date": "2026-12-02", "slot": "12:00", "type": "REEL", "ref": "18.58", "hook": "क्या आप भीतर से थक गए हैं?", "bg": "bgbank/s14.png", "files": ["reels/ghi_18_58.mp4"]}
+{"date": "2026-12-03", "slot": "12:00", "type": "REEL", "ref": "3.35", "hook": "दूसरों से तुलना करते हैं?", "bg": "bgbank/s11.png", "files": ["reels/ghi_3_35.mp4"]}
+{"date": "2026-12-04", "slot": "12:00", "type": "REEL", "ref": "2.48", "hook": "बहुत दबाव महसूस होता है?", "bg": "bgbank/n20.png", "files": ["reels/ghi_2_48.mp4"]}
+{"date": "2026-12-05", "slot": "12:00", "type": "REEL", "ref": "2.20", "hook": "किसी अपने को खोया है?", "bg": "bgbank/s20.png", "files": ["reels/ghi_2_20.mp4"]}
+{"date": "2026-12-06", "slot": "12:00", "type": "REEL", "ref": "5.23", "hook": "क्रोध पर वश नहीं रहता?", "bg": "bgbank/s13.png", "files": ["reels/ghi_5_23.mp4"]}
+{"date": "2026-12-07", "slot": "12:00", "type": "REEL", "ref": "6.35", "hook": "बहुत अधिक सोचते रहते हैं?", "bg": "bgbank/n11.png", "files": ["reels/ghi_6_35.mp4"]}
+{"date": "2026-12-08", "slot": "12:00", "type": "REEL", "ref": "2.3", "hook": "क्या आप हिम्मत हार रहे हैं?", "bg": "bgbank/n12.png", "files": ["reels/ghi_2_3.mp4"]}

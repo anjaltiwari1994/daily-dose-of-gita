@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HINDI Gita Reel (1080x1920, 11 s, music) on a bgbank/ background, for @daily.doseofgita.hindi.
+"""HINDI Gita Reel (1080x1920, 14 s, music; Sanskrit visible from frame 0) on a bgbank/ background, for @daily.doseofgita.hindi.
 Usage: python3 tools/render_reel_bg_hi.py input.json out.mp4
 input.json = {"bg":"bgbank/n09.png","hook":"<Hindi>","pill":"<Hindi mood>","san":"line1\\nline2","ref":"15.15","mean":"<short Hindi line>"}
 Schedule with videoCoverMilliseconds 10500."""
@@ -16,6 +16,9 @@ def page(p):
         assert a in h, a
         h = h.replace(a, b)
     return h.replace('<html><head>', '<html><head><meta charset="utf-8">', 1)
+# Hindi Reels: hook, pill and the Sanskrit lines are fully visible from frame 0 (the cover/first frame must show the verse).
+assert "show('.ln',[0.2],[0.9]);" in rb.TICK
+TICK = rb.TICK.replace("show('.ln',[0.2],[0.9]);", "show('.ln',[-1],[-0.5]);")
 if __name__ == '__main__':
     p = json.load(open(sys.argv[1])); out = sys.argv[2]
     rh.ensure_hindi_fonts()
@@ -24,7 +27,7 @@ if __name__ == '__main__':
         b = pw.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1920})
         pg.set_content(page(p)); pg.wait_for_timeout(800); print('fit', pg.evaluate(rb.FITJS))
         for i in range(int(rb.FPS * rb.DUR)):
-            pg.evaluate(rb.TICK, i / rb.FPS); pg.screenshot(path=f'{tmp}/f{i:04d}.jpg', type='jpeg', quality=93)
+            pg.evaluate(TICK, i / rb.FPS); pg.screenshot(path=f'{tmp}/f{i:04d}.jpg', type='jpeg', quality=93)
             if i == int(rb.FPS * rb.DUR) - 1: pg.screenshot(path=out.replace('.mp4', '_last.png'))
         b.close()
     rb.music.make('gita', rb.DUR, f'{tmp}/m.wav')
